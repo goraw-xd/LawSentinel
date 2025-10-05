@@ -2,9 +2,9 @@
 
  *AI Cybercrime Sentinel for Law Enforcement*
 
-    LawSentinel is an AI-driven system designed to detect, analyze, and predict cybercrime patterns across national and international networks. It provides law enforcement agencies, including police and Interpol, with actionable intelligence for proactive interventions.
+LawSentinel is an AI-driven system designed to detect, analyze, and predict cybercrime patterns across national and international networks. It provides law enforcement agencies, including police and Interpol, with actionable intelligence for proactive interventions.
 
-    It functions as a multi-layered observatory and forensic assistant, using AI to identify criminal networks, suspicious behavior, and emerging cybercrime trends in real time.
+ It functions as a multi-layered observatory and forensic assistant, using AI to identify criminal networks, suspicious behavior, and emerging cybercrime trends in real time.
 
 ---------------------------------------------------------
 
